@@ -11,13 +11,15 @@ discT   = 1/(1 + r)**card(y);
 * proof gallons left in a barrel of age a
 Q(a)  = Q0*(1 - delta)**age(a);
 
-* base price curve with the aging premium tilted by "tilt" per extra year
-pBase(a) = pM2(a)*(1 + tilt)**(age(a) - 1);
+* base price curve (mainstream or scarcity) with the aging premium tilted by "tilt" per extra year
+pBase(a) = pmult*(pM2(a)*(1 - scar - usagg - usbulk) + pScar(a)*scar + pAgg(a)*usagg + pBulk(a)*usbulk)*(1 + tilt)**(age(a) - 1);
 
 * demand shifter: decline of (g + gam*age) per year for Tdecl years, then flat
 pInt(a,y) = pBase(a) * power(max(1e-6, 1 - g - gam*age(a)), min(tt(y), Tdecl));
 
-I0(a) = I0share(a)*K;
+* barrels older than the oldest age tracked are put in the oldest age
+I0(a) = (I0share(a)*(1 - usekda) + I0kda(a)*usekda)*K
+      + sum(aall$(ord(aall) > card(a)), (I0share(aall)*(1 - usekda) + I0kda(aall)*usekda)*K)$(ord(a) = card(a));
 
 * --- Faustmann benchmark at final-year (post-decline) prices ---------------
 * Cycle: fill at time 0 (cost C), pay h for years 0..s-1, sell at time s.

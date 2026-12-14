@@ -2,8 +2,8 @@ $title Bourbon aging and refill model - baseline, experiments, sensitivity
 * =========================================================================
 * run_all.gms  -  reproduces every table and figure input for Milestone 3.
 *
-*   gams run_all                    full model, horizon to 2065
-*   gams run_all --lastyr=2055      shorter horizon (fits the GAMS demo license)
+*   gams run_all                    horizon to 2055, all 15 ages (fits the demo license)
+*   gams run_all --lastyr=2065      longer horizon (needs a full license)
 *
 * Writes to results/:
 *   summary.csv     one row per case x sensitivity (Tables 2 and 3)
@@ -39,7 +39,9 @@ Set
            b10       'slope = 0.10'
            b50       'slope = 0.50'
            tm02      'tilt = -0.02 (smaller aging premium)'
-           tp02      'tilt = +0.02 (larger aging premium)' /
+           tp02      'tilt = +0.02 (larger aging premium)'
+           scar      'scarcity price curve (Knob Creek premium after age 9)'
+           agg       'aggregated price curve (pooled cross-brand slope, 9.1% per year)' /
    item  'summary items'
          / npv_musd     'NPV of the warehouse (million 2026 $)'
            age26        'gallon-weighted average sale age, 2026 (yr)'
@@ -78,7 +80,7 @@ $macro SALEAGE(yy) ((sum(a, age(a)*Q(a)*SELL.l(a,yy)) / max(1e-9, sum(a, Q(a)*SE
 loop((sens,cs),
 *  reset every scalar to its calibrated value
    r = r_def;  delta = delta_def;  h = h_def;  tilt = tilt_def;  C = C_def;
-   g = g_def;  gam = gam_def;      slope = slope_def;
+   g = g_def;  gam = gam_def;      slope = slope_def;  scar = 0;  usagg = 0;
 
 *  demand case
    if(sameas(cs,'decl_old'), gam = 0.001);
@@ -98,6 +100,8 @@ loop((sens,cs),
    if(sameas(sens,'b50'),  slope = 0.50);
    if(sameas(sens,'tm02'), tilt  = -0.02);
    if(sameas(sens,'tp02'), tilt  =  0.02);
+   if(sameas(sens,'scar'), scar  =  1);
+   if(sameas(sens,'agg'),  usagg =  1);
 
 $  include solve_scen.gms
 
@@ -147,7 +151,7 @@ Parameters
    grid(ti,gi,*) 'grid results';
 
 loop((ti,gi),
-   r = r_def;  delta = delta_def;  h = h_def;  slope = slope_def;  C = C_def;
+   r = r_def;  delta = delta_def;  h = h_def;  slope = slope_def;  C = C_def;  scar = 0;  usagg = 0;
    gam = 0;  tilt = tiltv(ti);  g = gv(gi);
 
 $  include solve_scen.gms
@@ -177,7 +181,7 @@ $  include solve_scen.gms
 * -------------------------------------------------------------------------
 Parameter checks(*) 'model checks';
 
-r = r_def;  delta = delta_def;  C = C_def;  h = 0;  tilt = 0;  g = 0;  gam = 0;  slope = 0;
+scar = 0;  usagg = 0;  r = r_def;  delta = delta_def;  C = C_def;  h = 0;  tilt = 0;  g = 0;  gam = 0;  slope = 0;
 $include solve_scen.gms
 checks('c1_faustmann_age_2045') = sum(yref, SALEAGE(yref));
 checks('c1_tfaust')             = Tfaust;

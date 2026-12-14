@@ -58,10 +58,10 @@ Equations
 
 eq_obj..
    NPV =e= sum(y, disc(y)*(
-              sum(a, (pInt(a,y) - pBase(a)*slope*SELL(a,y)/K)*Q(a)*SELL(a,y))
+              sum(a, (pInt(a,y) - pBase(a)*slope*(SELL(a,y) + sig*sum(s2$(not sameas(s2,a)), SELL(s2,y)))/K)*Q(a)*SELL(a,y))
             - C*FILL(y)
             - h*(sum(a, INV(a,y) - SELL(a,y)) + FILL(y)) ))
-         + discT*( sum((a,y)$(ord(y) = card(y) and ord(a) < card(a)),
+         + termw*discT*( sum((a,y)$(ord(y) = card(y) and ord(a) < card(a)),
                        (INV(a,y) - SELL(a,y))*(W(a+1) - LEVstar))
                  + sum(y$(ord(y) = card(y)), FILL(y)*(W('1') - LEVstar))
                  + K*LEVstar );
