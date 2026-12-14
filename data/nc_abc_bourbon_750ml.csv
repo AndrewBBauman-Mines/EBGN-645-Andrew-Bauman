@@ -1,0 +1,108 @@
+brand,family,group,age,proof,retail
+John J Bowman Single Barrel,,main,10,100.0,59.95
+Bardstown Bourbon Company KSBW,,main,6,96.0,44.95
+Chicken Cock KY Straight Bourbon,,main,5,90.0,59.95
+Breckenridge Reserve Barrel Program,,main,5,86.0,45.95
+Breckenridge Bourbon,,main,5,86.0,45.95
+Rebel 4Y 100P,,main,4,100.0,21.95
+George Dickel Bourbon Whisky,,main,8,90.0,33.95
+Jim Beam Devil's Cut,,main,6,90.0,22.95
+Jim Beam Black,Jim Beam,main,7,90.0,22.95
+Barrell Bourbon,,main,5,120.0,79.95
+Montana Blackfoot River Bourbon,,main,2,80.0,39.95
+Old Hillside Straight Bourbon,,main,4,90.0,39.95
+Horse Soldier Barrel Strength,Horse Soldier,main,6,110.0,89.95
+Horse Soldier Small Batch,Horse Soldier,main,6,95.0,64.95
+Horse Soldier Straight Bourbon,Horse Soldier,main,3,87.0,54.95
+Jefferson's Reserve 8Y,,main,8,96.0,59.95
+Woodinville Straight Bourbon,,main,6,90.0,34.95
+2XO American Oak Bourbon,,main,5,92.0,44.95
+2XO French Oak Bourbon,,main,5,92.0,44.95
+Calumet Farm 8Y Bourbon,,main,8,90.0,49.95
+WhistlePig PiggyBack 6Y Bourbon,WhistlePig,main,6,100.0,49.95
+WhistlePig Snout To Tail Bourbon,WhistlePig,main,10,88.0,79.95
+Green River Bourbon,Green River,main,5,90.0,34.95
+Green River Wheated Bourbon,Green River,main,5,90.0,34.95
+Green River Full Proof Bourbon,Green River,main,6,117.3,49.95
+New Riff SB Bourbon Barrel Strength,,main,4,100.0,49.95
+Bib & Tucker Gold Roast Bourbon,,main,6,92.0,49.95
+Cream of Kentucky Small Batch,,main,6,100.0,59.95
+Early Times,,main,3,80.0,10.45
+Holladay Soft Red Wheat Bourbon,,main,6,100.0,59.95
+Howler Head Bourbon,,main,2,80.0,22.95
+Jim Beam 4Y,Jim Beam,main,4,80.0,17.95
+Johnny Drum Private Stock,,main,4,101.0,45.95
+Kentucky Gentleman,,main,4,80.0,8.95
+Maker's Mark Private Select,,main,6,108.0,69.95
+Noah's Mill,,main,4,114.3,69.95
+Old Crow,,main,3,80.0,9.95
+Old Forester,Old Forester,main,4,86.0,25.95
+Old Forester 1924,Old Forester,main,10,100.0,114.95
+Old Grand Dad,,main,4,80.0,19.95
+Penelope Bourbon,Penelope,main,2,80.0,34.95
+Penelope Barrel Strength 7Y,Penelope,main,7,115.0,59.95
+Redwood Empire Pipe Dream 101,Redwood Empire,main,5,101.0,49.95
+Redwood Empire Pipe Dream,Redwood Empire,main,4,90.0,34.95
+Rowan's Creek Bourbon,,main,4,100.1,49.95
+Benchmark Old #8,,main,4,80.0,10.95
+Very Old Barton,,main,6,86.0,15.95
+Weller 12Y,Weller,main,12,90.0,49.95
+Weller Antique 107,Weller,main,7,107.0,59.95
+Widow Jane 10Y,,main,10,91.0,69.95
+Willett Pot Still Reserve,,main,4,94.0,59.95
+Booker's,,main,7,126.3,89.95
+Baker's,,main,7,107.0,59.95
+Old Grand Dad 114,,main,4,114.0,32.95
+Bulleit Bourbon,,main,10,91.2,46.95
+Four Roses Small Batch,Four Roses,main,7,90.0,36.95
+Four Roses Yellow Label,Four Roses,main,7,80.0,22.95
+Four Roses 100,Four Roses,main,7,100.0,29.95
+Four Roses SB Barrel Strength,Four Roses,main,10,112.0,99.95
+Four Roses Single Barrel,Four Roses,main,9,100.0,47.95
+Four Roses Small Batch Select,Four Roses,main,7,104.0,54.95
+Jim Beam Double Oak,,main,4,86.0,22.95
+Russell's Reserve 10,,main,10,90.0,44.95
+Eagle Rare 10Y,,main,10,90.0,44.95
+Bernheim Original Wheat,,main,7,90.0,34.95
+Bib & Tucker Double Char,,main,6,88.0,49.95
+Bib & Tucker,,main,6,95.0,49.95
+Jack Daniel's Single Barrel Heritage,,main,7,100.0,69.95
+Knob Creek 9Y,Knob Creek,main,9,100.0,39.95
+Knob Creek 12Y,Knob Creek,main,12,100.0,69.95
+Knob Creek 15Y,,limited,15,100.0,119.95
+Knob Creek 18Y,,limited,18,100.0,169.95
+Elijah Craig 18Y,,limited,18,90.0,172.95
+Heaven Hill 7Y BIB,Heaven Hill BIB,main,7,100.0,49.95
+Henry McKenna 10Y BIB,Heaven Hill BIB,main,10,100.0,64.95
+Pappy Van Winkle 15,,allocated,15,107.0,299.95
+Pappy Van Winkle 20,,allocated,20,90.4,399.95
+Pappy Van Winkle 23,,allocated,23,95.6,499.95
+Van Winkle Special Reserve 12Y,Van Winkle,allocated,12,90.4,199.95
+Old Rip Van Winkle 10Y,Van Winkle,allocated,10,107.0,169.95
+Michter's 20Y,,allocated,20,114.0,1199.95
+Michter's Single Barrel 10Y,,allocated,10,94.4,199.95
+John A P Conoley Bourbon,Conoley,nccraft,1,105.0,29.95
+John A P Conoley Wheated Bourbon,Conoley,nccraft,3,101.0,36.95
+The Clover Single Barrel,,nccraft,4,92.0,39.95
+Southern Cross Bourbon,,nccraft,5,100.0,75.7
+Ava Gardner Select Bourbon,Ava Gardner,nccraft,6,102.0,69.95
+BCD East Lake Bourbon,,nccraft,3,92.0,59.8
+E M Walton's Straight Bourbon,,nccraft,6,90.0,49.95
+End of Days Survivors Cut Bourbon,,nccraft,6,92.0,64.95
+Frying Pan Shoals Bourbon,,nccraft,3,94.0,39.95
+Southern Star Bourbon Cask Strength,,nccraft,5,122.2,49.95
+Southern Star Bourbon,,nccraft,5,90.0,39.95
+Southern Star Paragon Cask Strength,,nccraft,5,114.0,59.95
+Southern Star Paragon BIB,,nccraft,5,100.0,49.95
+Conviction Bourbon,,nccraft,5,104.0,47.25
+Conviction 1929 Double Oak,,nccraft,5,104.0,74.95
+Oaklore Four Grain Bourbon,,nccraft,6,92.0,49.95
+Sergeant's Valor Select Bourbon,,nccraft,4,93.0,59.95
+Hidden Ships Bourbon,,nccraft,3,90.0,59.95
+Soldier's Cut Bourbon,,nccraft,1,82.0,44.95
+Weldon Mills Reserve Bourbon,,nccraft,1,110.0,64.95
+Damn Fine Kentucky Straight Bourbon,,nccraft,4,90.0,39.95
+Ava Gardner Select Bourbon 10,Ava Gardner,nccraft,10,103.0,74.95
+City Walk Bourbon,,nccraft,2,80.0,39.95
+Warehouse Distillery Bourbon,,nccraft,2,80.0,38.95
+Olde Raleigh Barrel Proof Bourbon,,nccraft,4,116.0,99.95
